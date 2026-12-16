@@ -1,0 +1,13 @@
+{
+  "filled_cells": 4501500,
+  "diagonal_cells": 3000,
+  "lower_triangle_cells": 4498500,
+  "upper_triangle_cells": 0,
+  "unparsable_cells": 0,
+  "zero_or_negative": 3000,
+  "nonzero_diagonal": 0,
+  "empty_cells": 4498500,
+  "pairs": 4498500,
+  "skew_raw": 0.815,
+  "skew_log1p": -2.084
+}
